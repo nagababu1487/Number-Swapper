@@ -1,0 +1,51 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>Swapping</title> 
+  <style> 
+    form { 
+      text-align: center; 
+    } 
+ 
+    input { 
+      width: 200px; 
+      height: 20px; 
+      color: black; 
+      background: lightgreen; 
+      text-align: center; 
+    } 
+ 
+    button { 
+      width: 30px; 
+      height: 24px; 
+      text-align: center; 
+      vertical-align: middle; 
+    } 
+  </style> 
+</head> 
+<body> 
+  <form> 
+    <h2>Swapping of Two Numbers</h2> 
+    <input type="number" id="fn" placeholder="First Number"> 
+    <button type="button" onclick="swap()">↔</button> 
+    <input type="number" id="sn" placeholder="Second Number"> 
+  </form> 
+ 
+  <script> 
+    function swap() { 
+    let a,b; 
+      a = +fn.value; 
+      b = +sn.value; 
+ 
+      // Swap logic 
+      let temp = a; 
+      a = b; 
+      b = temp; 
+ 
+      fn.value = a; 
+      sn.value = b; 
+    } 
+  </script> 
+</body> 
+</html>
